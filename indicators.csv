@@ -1,0 +1,4 @@
+indicator,type
+203.0.113.45,ip
+198.51.100.10,ip
+bad-example.test,domain
